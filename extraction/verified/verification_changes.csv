@@ -1,0 +1,7 @@
+change_id,date,record_ids,paper,what_changed,before,after,trigger
+VC01,2026-11-21,SAR-0075;SAR-0076;SAR-0077;SAR-0078,Sarkar_2011,page citation of P2O5/K2O rate (50 kg/ha),"page 6, p.267","page 5, p.266-267 (sentence spans pages)",QAQC C02 source traceability (value '50' not on cited page)
+VC02,2026-11-21,PAN-0092,Pandey_2012,unit of conventional-till stubble height,"unit 'cm (less than)'","unit 'cm', value_text 'less than 5 cm shoot left'",QAQC C03 mixed-unit warning
+VC03,2026-11-21,all Pandey available_P,Pandey_2012,unit of available P,"'mg/g' (PDF text layer)","'ug/g' (rendered page)",visual verification of Table 1 image during extraction
+VC04,2026-11-21,Ghosh and Sarkar latitude/longitude,Ghosh_2017;Sarkar_2011,coordinates converted from degrees-minutes,"text layer '26270N, 80140E'","26.45, 80.2333 (from 26°27'N, 80°14'E on rendered page)",visual verification during extraction
+VC05,2026-11-21,Sarkar Tables 2 and 7-8,Sarkar_2011,column assignment of interleaved table columns,"text layer interleaves TWF/DWF (Table 2) and 2001-02/2002-03 residue columns (Tables 7-8)",values assigned from rendered table layout,visual verification during extraction
+VC06,2026-11-21,PAN-0090;PAN-0092,Pandey_2012,treatment label of stubble-height records harmonised,"no-till phase / conventional-till phase","no-till phase (RNT rice; WNT wheat) / conventional-till phase (RCT rice; WCT wheat)",workbook audit (labels differed from sibling residue records)

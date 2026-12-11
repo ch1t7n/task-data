@@ -1,0 +1,130 @@
+{
+ "type": "object",
+ "properties": {
+  "paper_id": {
+   "type": "string"
+  },
+  "records": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "category": {
+      "type": "string",
+      "enum": [
+       "site",
+       "treatment",
+       "soil_initial",
+       "crop",
+       "tillage",
+       "fertiliser",
+       "organic",
+       "residue",
+       "irrigation",
+       "soil_end",
+       "soil_intermediate"
+      ]
+     },
+     "variable": {
+      "type": "string"
+     },
+     "treatment": {
+      "type": "string"
+     },
+     "treatment_level": {
+      "type": "string"
+     },
+     "crop": {
+      "type": "string"
+     },
+     "year": {
+      "type": "string"
+     },
+     "date": {
+      "type": "string"
+     },
+     "depth_top_cm": {
+      "type": "string"
+     },
+     "depth_bottom_cm": {
+      "type": "string"
+     },
+     "value": {
+      "type": "string"
+     },
+     "value_text": {
+      "type": "string"
+     },
+     "se": {
+      "type": "string"
+     },
+     "unit": {
+      "type": "string"
+     },
+     "method": {
+      "type": "string"
+     },
+     "page": {
+      "type": "string"
+     },
+     "location": {
+      "type": "string"
+     },
+     "source_type": {
+      "type": "string",
+      "enum": [
+       "table",
+       "text",
+       "figure",
+       "caption"
+      ]
+     },
+     "quote": {
+      "type": "string"
+     },
+     "note": {
+      "type": "string"
+     },
+     "needs_review": {
+      "type": "boolean"
+     }
+    },
+    "required": [
+     "category",
+     "variable",
+     "treatment",
+     "treatment_level",
+     "crop",
+     "year",
+     "date",
+     "depth_top_cm",
+     "depth_bottom_cm",
+     "value",
+     "value_text",
+     "se",
+     "unit",
+     "method",
+     "page",
+     "location",
+     "source_type",
+     "quote",
+     "note",
+     "needs_review"
+    ],
+    "additionalProperties": false
+   }
+  },
+  "extraction_warnings": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   }
+  }
+ },
+ "required": [
+  "paper_id",
+  "records",
+  "extraction_warnings"
+ ],
+ "additionalProperties": false
+}

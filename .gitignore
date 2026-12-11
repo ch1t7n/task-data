@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+.DS_Store
+# journal PDFs (copyright) - place them here locally
+papers/*.pdf
+# written by the pipeline when it runs
+data/
+extraction/figures/
+extraction/llm_raw/
+qaqc/qaqc_log.csv
+qaqc/dataset_qaqc.csv
+qaqc/derived_values.csv
+qaqc/completeness_matrix.csv

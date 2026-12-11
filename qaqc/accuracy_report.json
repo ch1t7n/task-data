@@ -1,0 +1,53 @@
+{
+ "A_text_layer_fidelity": {
+  "Ghosh_2017": {
+   "n": 250,
+   "found": 246,
+   "rate_pct": 98.4
+  },
+  "Pandey_2012": {
+   "n": 56,
+   "found": 54,
+   "rate_pct": 96.4
+  },
+  "Sarkar_2011": {
+   "n": 329,
+   "found": 327,
+   "rate_pct": 99.4
+  }
+ },
+ "B_manual_sample": {
+  "file": "qaqc/manual_check_sample.csv",
+  "n_sampled": 60,
+  "seed": 20261121
+ },
+ "B_manual_results": {
+  "n_checked": 60,
+  "n_match": 60,
+  "match_rate": 1.0,
+  "wilson95": [
+   0.9398,
+   1.0
+  ],
+  "by_paper": {
+   "Ghosh_2017": {
+    "n": 20,
+    "match": 20
+   },
+   "Pandey_2012": {
+    "n": 20,
+    "match": 20
+   },
+   "Sarkar_2011": {
+    "n": 20,
+    "match": 20
+   }
+  },
+  "mismatches": []
+ },
+ "C_llm_vs_verified": {
+  "Pandey_2012": "not run (no API credential in this environment)",
+  "Ghosh_2017": "not run (no API credential in this environment)",
+  "Sarkar_2011": "not run (no API credential in this environment)"
+ }
+}
